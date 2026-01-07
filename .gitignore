@@ -1,0 +1,65 @@
+# ============================================
+# Python
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Type checkers and testing
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# ============================================
+# IDEs and Editors
+# ============================================
+
+# VSCode
+**/.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# ============================================
+# Platform Specific
+# ============================================
+
+# macOS
+**/.DS_Store
+
+# Windows
+Thumbs.db
+*.lnk
+
+# ============================================
+# Project Specific
+# ============================================
+
+# Config files
+.config/
